@@ -4,7 +4,7 @@ title: Optimus — Terms of Service
 
 # Optimus Terms of Service
 
-Last updated: October 1, 2026
+Last updated: December 29, 2026
 
 Optimus is a Discord bot that detects scam and phishing images. By using a server that has added it, you agree to these terms.
 
@@ -14,11 +14,15 @@ It checks images posted in a server for known scams and phishing, and helps the 
 
 ## Moderation
 
-If an image you post matches a known scam, the bot may remove it and, depending on the moderators' settings, time you out, kick or ban you. You may get a DM telling you why. If you think it's a mistake, contact the server's moderators.
+If an image you post matches a known scam, the bot may remove it automatically and, depending on the moderators' settings, time you out or ban you. When that happens, or when the moderators confirm one of your images as a scam, the bot may also delete other images it checked from you in the previous 24 hours, including ones first marked fine, and block them. After a ban it may also delete your other recent messages. Other suspicious images are sent to the moderators, who decide. You may get a DM telling you why. If you think it's a mistake, contact the server's moderators.
 
 ## Your posts
 
 Your posts stay yours. The bot only checks them for scams.
+
+## Server moderators
+
+Moderators choose the bot's settings and are responsible for the actions they take with it.
 
 ## Fair use
 
@@ -39,3 +43,5 @@ alexr@perplexity.ai
 ## Changes
 
 These terms may change. The date at the top shows the latest version.
+
+See also the [Privacy Policy](./privacy).
